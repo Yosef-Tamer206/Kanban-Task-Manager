@@ -23,6 +23,17 @@ A Trello-style Kanban board for organizing tasks across three columns: To Do, In
 - Tailwind CSS (CDN build)
 - Font Awesome icons
 
+## Project Structure
+
+```
+index.html
+css/style.css
+js/script.js
+assets/vite.svg
+docs/screenshot.png
+```
+
+
 ## Run Locally
 
 ```bash
